@@ -1,4 +1,4 @@
-## Faraaz Arsath - Data Scientist 👨‍💻
+## Faraaz Arsath - Data & AI Professional 👨‍💻
 👋🏻 Hey, Welcome to my Github Profile.
 - ⚕️ Biomedical Engineering background with 5+ years of professional Data Science experience  
 - 📊 Working on large-scale social protection data analytics and reporting solutions.  
