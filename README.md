@@ -1,7 +1,7 @@
 ## Faraaz Arsath - Data Scientist 👨‍💻
 👋🏻 Hey, Welcome to my Github Profile.
-- ⚕️ Biomedical Engineering background with 8+ years of professional experience  
-- 📊 Transitioned to Data Science in 2022  
+- ⚕️ Biomedical Engineering background with 5+ years of professional IT experience  
+- 📊 Working on large-scale social protection data analytics and reporting solutions.  
 - 🌍 Active contributor to Omdena community projects and real-world AI challenges  
 - 👨‍💻 Lifelong learner, keeping updated with AI and Data Science trends through blogging and industry events
 
