@@ -1,9 +1,9 @@
 # Faraaz Arsath — Data & AI Professional
 
-Data Scientist with a **Biomedical Engineering** background and **5+ years of experience** turning complex datasets into large-scale analytics, reporting systems, and practical AI products.
+Data & Analytics professional with **10+ years of cross-domain experience** (including **5+ years in Data Science**), turning complex datasets into large-scale analytics and reporting systems—currently expanding into **AI Engineering** through hands-on LLM, RAG, and multi-agent projects.
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/faraazarsath/)
-[[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:FARAAZARSATH@GMAIL.COM)
+<a href="https://www.linkedin.com/in/faraazarsath/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:faraazarsath@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ### What I Do
 - **Large-Scale Analytics & BI:** Building social protection data analytics and reporting solutions using SQL, Snowflake, PostgreSQL, Power BI, and Tableau.
